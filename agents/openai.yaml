@@ -1,0 +1,4 @@
+interface:
+  display_name: "ProjectC 新链 Connector"
+  short_description: "为 ProjectC 构建新链 connector 服务"
+  default_prompt: "使用 $projectc-new-chain-connector 为这个仓库或一个空白目录设计并实现新的区块链 connector 服务。"
